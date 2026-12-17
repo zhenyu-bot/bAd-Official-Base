@@ -15,6 +15,7 @@ bAd is a non-profit organization. This repository is for sharing the officially 
 ---
 
 ## News!!
+- In 17, Dec, 2026, the members of the 1st bAd Ministerial Supervision and Electoral Committee (**Yang Zhenyu, Chair; Zhou Ziyi, Ren Hui, Zhu Qinyu, Cao Xiaoman**) have stepped down upon the completion of their term. The committee has performed its duties conscientiously and made positive contributions to the sustained and sound development of bAd. We hereby extend our sincere gratitude and best wishes to them.
 - Congratulations to our club for successfully passing stress test of our customized real-time display and referee system for individual and team events!
 - Congratulations to our 16 players who have advanced to the quarterfinals of various events in the 2026 CQU CUP (32 players in total).
 - The preparatory committee for the 2027 bAd Masters Tournament and Entertainment Match has been officially established. The members are **Ren Mengmeng (leader), Pu Jinke, Hu Yijie, and Wei Xiuyuan.** This is an A-level tournament (Chongqing) listed by bAd. We wish it every success!
