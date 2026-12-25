@@ -15,10 +15,11 @@ bAd is a non-profit organization. This repository is for sharing the officially 
 ---
 
 ## News!!
+- We are delighted to announce that CQU bAd minister has officially formed the management team with members being **Ren Mengmeng (Minister), Hu Yijie (Assistant), and Wei Xiuyuan (Assistant)**.
+- We are delighted to announce that **Ren Mengmeng** has been selected as the latest CQU bAd minister by the 2nd Ministerial Supervision and Electoral Committee of CQU bAd.
 - We are delighted to announce that the 2nd Ministerial Supervision and Electoral Committee of CQU bAd has been officially established, with members being **Tang Mingzhang (Chair), Li Qinhong, Li Zhibin, Zhang Congyi, Zhao Sanle, Deng Xiangyu, Wang Jiayi, Fang Dezhi, Pu Jinke, Lai Yangyi, Wang Peixuan, Ma Fengting, Tan Chen, Liao Ruiying, and Li Hanxi**, serving a term from December 2026 to June 2027.
 - In 17, Dec, 2026, the members of the 1st bAd Ministerial Supervision and Electoral Committee (**Yang Zhenyu, Former Chair; Zhou Ziyi, Ren Hui, Zhu Qinyu, Cao Xiaoman**) have stepped down upon the completion of their term. The committee has performed its duties conscientiously and made positive contributions to the sustained and sound development of bAd. We hereby extend our sincere gratitude and best wishes to them.
 - Congratulations to our club for successfully passing stress test of our customized real-time display and referee system for individual and team events!
-- Congratulations to our 16 players who have advanced to the quarterfinals of various events in the 2026 CQU CUP (32 players in total).
 
 ---
 
@@ -85,8 +86,8 @@ Latest organizational layout of bAd:
 
 We are delighted to announce that:
 - The 2nd Ministerial Supervision and Electoral Committee of CQU bAd has been officially established, with members being **Tang Mingzhang (Chair), Li Qinhong, Li Zhibin, Zhang Congyi, Zhao Sanle, Deng Xiangyu, Wang Jiayi, Fang Dezhi, Pu Jinke, Lai Yangyi, Wang Peixuan, Ma Fengting, Tan Chen, Liao Ruiying, and Li Hanxi**, serving a term from December 2026 to June 2027
-- The Minister selected by the 1st Ministerial Supervision and Electoral Committee of CQU bAd is Mengmeng Ren, serving from June 2026 to December 2026
-- The Minister has nominated Yijie Hu and Xiuyuan Wei as assistants to form the management team, which has been appointed by the council
+- The Minister selected by the 2nd Ministerial Supervision and Electoral Committee of CQU bAd is **Mengmeng Ren**, serving from December 2026 to June 2026
+- The Minister has nominated **Yijie Hu** and **Xiuyuan Wei** as assistants to form the management team, which has been appointed by the council
 
 ---
 
