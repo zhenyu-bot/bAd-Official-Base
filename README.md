@@ -86,7 +86,7 @@ Latest organizational layout of bAd:
 
 We are delighted to announce that:
 - The 2nd Ministerial Supervision and Electoral Committee of CQU bAd has been officially established, with members being **Tang Mingzhang (Chair), Li Qinhong, Li Zhibin, Zhang Congyi, Zhao Sanle, Deng Xiangyu, Wang Jiayi, Fang Dezhi, Pu Jinke, Lai Yangyi, Wang Peixuan, Ma Fengting, Tan Chen, Liao Ruiying, and Li Hanxi**, serving a term from December 2026 to June 2027
-- The Minister selected by the 2nd Ministerial Supervision and Electoral Committee of CQU bAd is **Mengmeng Ren**, serving from December 2026 to June 2026
+- The Minister selected by the 2nd Ministerial Supervision and Electoral Committee of CQU bAd is **Mengmeng Ren**, serving from December 2026 to June 2027
 - The Minister has nominated **Yijie Hu** and **Xiuyuan Wei** as assistants to form the management team, which has been appointed by the council
 
 ---
